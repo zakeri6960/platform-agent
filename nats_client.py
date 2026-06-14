@@ -34,7 +34,7 @@ class NatsClient:
 
     async def connect(self):
         await self.nc.connect(
-            servers=["nats://localhost:4222"],
+            servers=["nats://163.5.94.5:4222"],
             disconnected_cb=self.on_disconnect,
             reconnected_cb=self.on_reconnect,
             closed_cb=self.on_closed,

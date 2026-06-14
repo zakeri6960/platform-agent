@@ -4,7 +4,7 @@ import requests
 
 class AgentActivator:
     def __init__(self, base_url: str | None = None):
-        self.base_url = base_url or os.getenv("PLATFORM_URL", "http://localhost:3000")
+        self.base_url = base_url or os.getenv("PLATFORM_URL", "http://163.5.94.5")
 
     def activate(self, registration_key: str):
         response = requests.post(

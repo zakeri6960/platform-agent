@@ -6,7 +6,7 @@ class AgentMetadataBuilder:
         return {
             "agentId": credentials["agent_id"],
             "secretKey": credentials["secret_key"],
-            "model": config.get("model", "gemma3"),
+            "model": config.get("model", ""),
             "capabilities": config.get("capabilities", []),
             "supportsStreaming": config.get("supports_streaming", True),
             "status": "ONLINE",

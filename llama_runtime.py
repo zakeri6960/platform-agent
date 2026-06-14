@@ -6,9 +6,9 @@ import httpx
 
 
 class LlamaRuntime:
-    def __init__(self):
+    def __init__(self, model):
         self.process = None
-
+        self.model = model
         self.host = "127.0.0.1"
         self.port = int(os.getenv("LLAMAFILE_PORT", "8080"))
 
@@ -20,7 +20,7 @@ class LlamaRuntime:
                 str(
                     base_dir
                     / "models"
-                    / "TinyLLama-4.6M-v0.0-F16.llamafile"
+                    / self.model
                 ),
             )
         )
